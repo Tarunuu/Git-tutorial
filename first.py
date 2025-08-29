@@ -1,2 +1,2 @@
 a = "Welcome to MLOps Playlist"
-b = "Thnaks for starting the MLOps"
+b = "Thanks for starting the MLOps"
